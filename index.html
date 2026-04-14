@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- إضافة FontAwesome في <head> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maryam Albaba | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Animated Background -->
+  <div id="tsparticles"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2>Maryam Albaba</h2>
+    <ul>
+       <li><button id="modeToggle">🌙</button></li>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Expertise</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+     
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <h1>Maryam Albaba</h1>
+    <h2>Software Engineer | Mobile Developer </h2>
+
+    <p>
+      Hello! I Am Maryam Albaba — A Software Engineer who judges a book by its cover...
+      Because if the cover does not impress you what else can?
+    </p>
+  <a href="docs/MaryamAlbabaCv.pdf" download class="cv-btn">
+    <i class="fas fa-download"></i> Download Cv
+  </a>
+<br>
+<br>
+    <div class="hero-links">
+      <a href="https://t.me/software_mystrey" target="_blank">Telegram</a>
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+      <a href="https://github.com/maryamalbaba" target="_blank">GitHub</a>
+    
+  
+</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>Who I Am ?</h2>
+    <p>
+      Passionate about creating impactful technical solutions that drive digital transformation.
+      I am constantly driven to think innovatively about enhancing user experience and automating
+      processes by leveraging the best tools and latest technologies.
+    </p>
+    <p>
+      I have worked as a Mobile Application Developer on more than four projects, and as a UI/UX
+      Designer on over five real-world projects, delivering practical and user-centered digital solutions.
+    </p>
+  </section>
+
+  <!-- Expertise -->
+  <section class="skills" id="skills">
+    <h2>My Expertise</h2>
+
+    <div class="experience-card" data-aos="fade-up">
+      <h3>Flutter Development</h3>
+      <ul>
+        <li>Micro App Architecture</li>
+        <li>Clean Architecture</li>
+        <li>BLoC & Riverpod State Management</li>
+        <li>REST API Integration</li>
+        <li>Google Maps Integration</li>
+        <li>Unit Testing & Performance Testing</li>
+        <li>Design Patterns</li>
+      </ul>
+    </div>
+
+    <div class="experience-card" data-aos="fade-up" data-aos-delay="200">
+      <h3>UI / UX Design</h3>
+      <ul>
+        <li>User Research & Usability</li>
+        <li>Wireframes & User Flows</li>
+        <li>High Fidelity Prototypes</li>
+        <li>Design Systems</li>
+        <li>Accessibility & UX Improvements</li>
+        <li>Developer Collaboration</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <h2>Selected Work – Mobile Development</h2>
+
+    <div class="project-card">
+      <div class="phone">
+        <img src="images/project1.png">
+      </div>
+      <div class="project-info content-card">
+        <h3>Mighras – Student Management System</h3>
+        <p>
+          Mighras is a comprehensive student
+          management system designed to manage
+          student records, grades, lessons,
+          attendance, and absences. The system also
+          includes interactive challenges and
+          memorization (recitation) features to
+          enhance student engagement and learning
+          outcomes.
+          The project was developed with a strong focus on
+          scalability, performance, and maintainability,
+          utilizing modern software engineering best practices
+          and technologies, including:
+          Clean Architecture to ensure a clear separation of
+          concerns and long-term maintainability
+          BLoC state management for predictable and scalable
+          state handling
+          Caching mechanisms to improve performance and reduce
+          unnecessary network requests
+          Performance testing to ensure system efficiency and
+          responsiveness under load
+          <br> My role: Flutter dev 2025-5-10
+        </p>
+        
+        <a href="https://github.com/maryamalbaba/Migrass_teacher_app" target="_blank">
+   <i class="fab fa-github"></i> View Source Code
+</a>
+      </div>
+    </div>
+
+
+    <!--,,,,,,,-->>
+    <div class="project-card">
+      <div class="phone">
+        <img src="images/project3.png">
+      </div>
+     <div class="project-info content-card">
+        <h3>Boffee reading system</h3>
+        <p>Boofee is a digital library application designed to enhance the
+          reading experience through engagement and motivation. The app provides
+          access to a wide collection of digital books while tracking readers’
+          progress and encouraging consistent reading habits.
+          Key features include reader levels, points, and progress tracking to
+          support user growth and engagement through gamification.
+          The application was built using modern Flutter technologies and best
+          practices, including:
+          Syncfusion PDF for advanced PDF viewing and reading functionalities
+          BLoC state management for scalable and predictable state handling
+          Provider for efficient dependency and state management
+          Gamification techniques to increase user motivation and retention.
+
+          <br> My role: Flutter dev 2024-5-10
+        </p>
+
+<a href="https://github.com/maryamalbaba/BoffeeBookuser" target="_blank">
+   <i class="fab fa-github"></i> View Source Code
+</a>
+      </div>
+    </div>
+    <!--,,,,,,,-->>
+    <div class="project-card">
+      <div class="phone">
+        <img src="images/Alshamel.png">
+      </div>
+    <div class="project-info content-card">
+        <h3>Al-Shamel educational system </h3>
+        <p>Al-Shamel is an educational assessment application
+          designed for high school (Baccalaureate) students.
+          The app provides structured quizzes for lessons
+          and units, enabling students to test their
+          knowledge and track their academic progress.
+          In addition, the application allows institutes to evaluate
+          students’ performance and manage their grades efficiently.
+          The project was developed following modern development
+          methodologies and clean coding standards, utilizing:
+          Agile methodology for iterative and flexible development
+          BLoC state management for scalable and maintainable
+          application state
+          Shared Preferences for local data persistence
+          GetIt for dependency injection
+          Adherence to SOLID principles
+          Implementation of common Design Patterns, including Adapter
+          and State patterns.
+
+          <br> My role: Flutter dev 2024-11-10
+        </p>
+     
+        <a href="https://github.com/maryamalbaba/ibn-_hyan_final" target="_blank">
+   <i class="fab fa-github"></i> View Source Code
+</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="phone">
+        <img src="images/project2.png">
+      </div>
+     <div class="project-info content-card">
+        <h3>Banking System Application</h3>
+        <p>
+
+          This project is a mobile banking system with a strong focus on software architecture, scalability, and clean
+          engineering practices. The application was designed using a Micro App Architecture, where each feature is
+          developed as an independent module (separate project), enabling high modularity, reusability, and ease of
+          maintenance
+          Each feature communicates with others through an event-driven architecture, ensuring loose coupling and clear
+          separation of responsibilities. Additionally, every feature follows Clean Architecture principles
+          independently.
+          Key technical highlights include:
+          Micro App Architecture, with each feature implemented as a standalone module
+          Event-based communication between features for decoupled interaction
+          Clean Architecture applied at the feature level
+          Implementation of advanced Design Patterns, including:
+          Adapter
+          Chain of Responsibility
+          Observer
+          State
+          Robust unit testing to ensure code reliability and correctness
+          Integrated notifications system
+          Strong emphasis on architectural consistency and long-term maintainability.
+
+          <br> My role: Flutter dev 2025-12-19
+
+        </p>
+        <p> this is a part of code to take a look</p>
+        <a href="https://github.com/maryamalbaba/bankingSystem2" target="_blank">
+   <i class="fab fa-github"></i> View Source Code
+</a>
+      </div>
+    </div>
+    <!--/archetecture-->
+    <section class="architecture">
+      <h2>Engineering Mindset</h2>
+
+      <div class="architecture-layout">
+
+        <div class="architecture-grid">
+          <div class="arch-card">
+            <h3>Software Architecture</h3>
+            <p> Designing enterprise-grade mobile architectures using Clean Architecture,
+              Micro-App modularization, and Event-Driven communication patterns
+              to ensure scalability, maintainability, extensibility, and loose coupling
+              across complex Flutter applications.</p>
+          </div>
+
+          <div class="arch-card">
+            <h3>Application Security</h3>
+            <p>
+              Applying advanced mobile security mechanisms including AES encryption for secure client-server
+              communication,
+              Root/Jailbreak detection, secure token/session handling, encrypted local persistence,
+              API request protection, and runtime integrity validation. </p>
+          </div>
+        
+
+          <div class="arch-card">
+            <h3>Performance Optimization</h3>
+            <p>Focus on caching, lazy loading, and efficient rebuilds.</p>
+          </div>
+
+          <div class="arch-card">
+            <h3>Testing Strategy</h3>
+            <p>Unit Testing, Widget Testing, and architecture validation.</p>
+          </div>
+        </div>
+
+        <div class="architecture-visual">
+          <iframe src="https://lottie.host/embed/9abba5f4-ff06-452e-8bc4-9141add2ecba/2jyDRYYO2l.lottie" frameborder="0"
+            allowfullscreen>
+          </iframe>
+        </div>
+    </section>
+
+
+
+<section class="stats-section">
+
+  <div class="stats-layout">
+
+    <div class="stats-grid">
+
+      <div class="stat-card">
+        <h3>100%</h3>
+        <p>Scalable Code Mindset</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>3+</h3>
+        <p>Years Experience</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>20+</h3>
+        <p>Architectural Patterns Used</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>6+</h3>
+        <p>Real-World Clients</p>
+      </div>
+
+    </div>
+
+    <div class="stats-visual">
+      <iframe
+        src="https://lottie.host/embed/50f2c2f1-5143-4162-9012-0fad72d168a2/429VEZT2px.lottie"
+        frameborder="0">
+      </iframe>
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- ui ux
+    فصل واضح قبل UI/UX -->
+
+    <!--
+    <hr style="margin:50px 0; border:1px solid #4fd1c5;">
+
+    <h2>UI / UX Projects</h2>
+    <div class="uiux-grid">
+      <div class="uiux-card">
+        <img src="images/ui_project1.png" alt="UI Project 1">
+        <div class="project-info">
+          <h3>UI Project 1</h3>
+          <p>Short description of this UI project.</p>
+          <a href="https://www.figma.com" target="_blank">View on Figma</a>
+        </div>
+      </div>
+
+      <div class="uiux-card">
+        <img src="images/ui_project2.png" alt="UI Project 2">
+        <div class="project-info">
+          <h3>UX Project 1</h3>
+          <p>Short description of this UX project.</p>
+          <a href="https://www.figma.com" target="_blank">View on Figma</a>
+        </div>
+      </div>
+
+      <div class="uiux-card">
+        <img src="images/ui_project3.png" alt="UI Project 3">
+        <div class="project-info">
+          <h3>UI Project 2</h3>
+          <p>Short description of this UI project.</p>
+          <a href="https://www.figma.com" target="_blank">View on Figma</a>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- بعد UI/UX مباشرة، نترك المسافة قبل Tools & Technologies -->
+
+    <div class="Tools && technologies" style="margin-top:200px;">
+      <h2 class="section-title">Tools & Technologies</h2>
+      <div class="skill">
+        <p>Postman, Swagger (API Testing & Documentation)</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="97%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Git (GitHub, GitLab)</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="97%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Unit Test</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="90%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Firebase,supabase</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="92%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>jira</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="95%"></div>
+        </div>
+      </div>
+      <div class="skill">
+        <p>Agile process model</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="95%"></div>
+        </div>
+      </div>
+      <div class="skill">
+        <p>RESTful Api</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="100%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Figma (UI Design & Prototyping)</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="95%"></div>
+        </div>
+      </div>
+      <div class="skill">
+        <p>InVision (Prototyping & Collaboration)</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="95%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Wireframing & User Flows</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="93%"></div>
+        </div>
+      </div>
+      <div class="skill">
+        <p>Algorithms</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="80%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>n8n</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="80%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>gamification</p>
+        <div class="progress">
+          <div class="progress-bar" data-width="82%"></div>
+        </div>
+      </div>
+
+  </section>
+  <!--- end progress-->>
+
+  <!--experience time line-->
+  <section class="experience" id="experience">
+    <h2>Experience & Volunteering</h2>
+
+
+
+    <div class="timeline">
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Software Engineer – Volunteer</h3>
+          <span>Directorate of Education in Damascus</span>
+          <p>
+            Contributed to the development and improvement of digital solutions
+            supporting educational and administrative processes.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Software Engineering Trainer – Volunteer</h3>
+          <span>Women Tech</span>
+          <p>
+            Delivered technical training and mentoring in software engineering,
+            focusing on empowering women in technology.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Mobile App Developer & UI/UX Designer – Freelance</h3>
+          <span>Freelance | 2 Years</span>
+          <p>
+            Developed mobile applications, designed UI/UX systems, and delivered
+            complete software solutions for clients.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+
+  </section>
+  <!--experience time line-->
+  <!-- Contact -->
+  <!-- Contact -->
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <div class="contact-icons">
+
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=maryamalbaba200@gmail.com" target="_blank" class="contact-icon">
+    <i class="fas fa-envelope"></i>
+</a>
+
+            
+      <a href="http://t.me/maryam_albaba2" target="_blank" class="contact-icon">
+        <i class="fab fa-telegram-plane"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/maryam-albaba-7bb996331/" target="_blank" class="contact-icon">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="https://wa.me/963940894567" target="_blank" class="contact-icon">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
